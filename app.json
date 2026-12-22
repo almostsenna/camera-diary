@@ -20,6 +20,17 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-image",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Дозвольте доступ до фотографій для створення записів.",
+          "cameraPermission": "Дозвольте доступ до камери для створення фотографій.",
+          "microphonePermission": false
+        }
+      ]
+    ]
   }
 }
